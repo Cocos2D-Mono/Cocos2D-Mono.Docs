@@ -17,6 +17,10 @@ MonoGame makes its window without a scene, so a Cocos2D-Mono game adopts scenes 
 UIKit's scenes aren't cocos2d's scenes. A UIKit scene (`UIWindowScene`) holds an app's windows. It has nothing to do with `CCScene` or `CCDirector`.
 :::
 
+:::caution Mac Catalyst
+Mac Catalyst apps built with Xcode 27 are stopped at launch on macOS 27 too, but this guide doesn't cover them yet. Build a Mac Catalyst head with Xcode 26 for now.
+:::
+
 ## 1. Make `Program` the scene delegate too
 
 Replace your app delegate with a class that's both the app delegate and the scene delegate. This is the iOS template's `Program.cs` from Cocos2D-Mono 2.11.0. Change `MyGame.iOS` and `Game1` to your own namespace and game class:
@@ -93,8 +97,9 @@ Add an empty `UIApplicationSceneManifest`. `GetConfiguration` supplies the confi
 
 ## What else changes
 
-- **Other app delegate code.** UIKit still calls the app delegate's other methods, such as `application:didFinishLaunchingWithOptions:`. `Program` no longer inherits from `UIApplicationDelegate`, so implement the ones you need as methods with their `[Export]` selectors, as `GetConfiguration` does. Code that sets up windows, or the game, belongs in `WillConnect`.
-- **Opening URLs.** In an app with scenes, UIKit sends URLs to the scene delegate (`scene:openURLContexts:`), not to the app delegate's `OpenUrl`.
+- **App delegate methods.** UIKit still calls the app delegate's launch-time and other app-level methods, such as `application:didFinishLaunchingWithOptions:`, `applicationDidReceiveMemoryWarning:` and `applicationWillTerminate:`. `Program` no longer inherits from `UIApplicationDelegate`, so implement the ones you need as methods with their `[Export]` selectors, as `GetConfiguration` does. Code that sets up windows, or the game, belongs in `WillConnect`.
+- **Foreground and background.** In an app with scenes, UIKit doesn't call the app delegate's `applicationDidBecomeActive:`, `applicationWillResignActive:`, `applicationDidEnterBackground:` or `applicationWillEnterForeground:`. It calls the scene delegate's `sceneDidBecomeActive:`, `sceneWillResignActive:`, `sceneDidEnterBackground:` and `sceneWillEnterForeground:` instead. Move code from those overrides, such as saving the game when it goes to the background, either to those scene delegate methods or to your `CCApplication` subclass's `ApplicationDidEnterBackground` and `ApplicationWillEnterForeground`. The engine calls those two from MonoGame's `Game.Deactivated` and `Game.Activated`, on every platform.
+- **Opening URLs.** In an app with scenes, UIKit sends a URL to the scene delegate, not to the app delegate's `OpenUrl`. While the scene is connected, the URL arrives in `scene:openURLContexts:`. A URL that launches the app, or connects its scene again, arrives in `WillConnect`'s `connectionOptions.UrlContexts` instead, so handle it there too.
 - **Text fields.** From 2.11.0, `CCTextFieldTTF` shows its keyboard dialog itself on iOS, so the dialog works in an app with scenes. Earlier versions call MonoGame's `KeyboardInput.Show`, which in MonoGame 3.8.6.1 uses `UIAlertView`, and UIKit doesn't allow that in an app with scenes. If your game calls `KeyboardInput.Show` or `MessageBox.Show` itself, they have the same problem until a MonoGame release has MonoGame's fix. So far only 3.8.7-preview.1 has it.
 
 ## Checking it
