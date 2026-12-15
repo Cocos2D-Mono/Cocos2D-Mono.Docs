@@ -18,7 +18,7 @@ UIKit's scenes aren't cocos2d's scenes. A UIKit scene (`UIWindowScene`) holds an
 :::
 
 :::caution Mac Catalyst
-Mac Catalyst apps built with Xcode 27 are stopped at launch on macOS 27 too, but this guide doesn't cover them yet. Build a Mac Catalyst head with Xcode 26 for now.
+Mac Catalyst apps built with Xcode 27 are stopped at launch on macOS 27 too, but this guide doesn't cover them yet: in a scene, MonoGame's window keeps the size of the Mac's screen instead of the scene's. For now, leave a Mac Catalyst head on its old app delegate, and build it with Xcode 26. If it shares `Program.cs` with the iOS head, keep the scene code out of it with `#if !MACCATALYST`.
 :::
 
 ## 1. Make `Program` the scene delegate too
