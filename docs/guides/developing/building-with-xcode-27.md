@@ -106,4 +106,6 @@ Add an empty `UIApplicationSceneManifest`. `GetConfiguration` supplies the confi
 
 Build with Xcode 27 and run the game in an iOS 27 simulator. Then check that sending it to the background and back pauses and resumes it, as before.
 
+When UIKit makes a new scene session, such as on the game's first launch, it logs `Info.plist contained no UIScene configuration dictionary (looking for configuration named "Default Configuration")` as an error. That's expected: `GetConfiguration` makes the configuration in code, and `Info.plist` doesn't define one. The game runs normally.
+
 Apple's [TN3187: Migrating to the UIKit scene-based life cycle](https://developer.apple.com/documentation/technotes/tn3187-migrating-to-the-uikit-scene-based-life-cycle) has the background.
