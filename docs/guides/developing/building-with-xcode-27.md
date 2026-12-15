@@ -1,5 +1,5 @@
 ---
-sidebar_position: 5
+sidebar_position: 4.5
 title: Building for iOS with Xcode 27
 ---
 
