@@ -17,6 +17,16 @@ const showcase = [
     ],
   },
   {
+    title: "Overtone",
+    studio: "Broken Walls Studios",
+    blurb: "An arcade game you play by ear: catch humming shapes and build sweet chords.",
+    image: "img/showcase/overtone.png",
+    links: [
+      { label: "Google Play", url: "https://play.google.com/store/apps/details?id=brokenwallsstudios.games.overtone" },
+      { label: "itch.io", url: "https://brokenwallsstudios.itch.io/overtone" },
+    ],
+  },
+  {
     title: "NeuroNation",
     studio: "Synaptikon GmbH",
     blurb: "Scientific brain training used by millions worldwide.",
