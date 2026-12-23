@@ -11,7 +11,7 @@ The major difference is that 2.4.0 now requires .NET 6 and Visual Studio 2022. Y
 It is recommend that you use the updated [Cocos2D-Mono Visual Studio 2022 Extension](https://marketplace.visualstudio.com/items?itemName=Cocos2D-MonoTeamBrokenWallsStudios.cocos2dmonoprojecttemplates) which contains the new project templates that will help with the migration process.
 
 ## WindowsDX, DesktopGL, and UWP
-Upgrading from 2.3.X should be as straightforward as upgrading your `TargetFramework`, Cocos2d-Mono version and MonoGame version.
+Upgrading from 2.3.X should be as straightforward as upgrading your `TargetFramework`, Cocos2D-Mono version and MonoGame version.
 
 Edit your csproj file to change your `TargetFramework`:
 

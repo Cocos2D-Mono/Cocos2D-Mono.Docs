@@ -16,7 +16,7 @@ Both packages ship the **identical engine runtime** (`Cocos2DMono.dll`). The onl
 
 ## The gotcha worth knowing: MGCB does not flow transitively
 
-The MGCB package ships its MSBuild targets in `build/` only — **not** `buildTransitive/` — which means the content-build task does **not** activate in your game project just because a package you reference depends on it. This is standard MonoGame behavior, not a Cocos2d-Mono quirk.
+The MGCB package ships its MSBuild targets in `build/` only — **not** `buildTransitive/` — which means the content-build task does **not** activate in your game project just because a package you reference depends on it. This is standard MonoGame behavior, not a Cocos2D-Mono quirk.
 
 The practical consequence: **a game project that uses the content pipeline should reference `MonoGame.Content.Builder.Task` directly**, exactly as a plain MonoGame game would:
 

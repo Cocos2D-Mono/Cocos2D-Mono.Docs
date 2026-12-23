@@ -16,7 +16,7 @@ function HomepageHeader() {
     <header className={clsx("hero hero--primary", styles.heroBanner)}>
       <div className="container">
         <h1 className="hero__title">
-          <img src={useBaseUrl("img/logo-text.svg")} alt="Cocos2d-Mono" />
+          <img src={useBaseUrl("img/logo-text.svg")} alt="Cocos2D-Mono" />
         </h1>
         <p className="hero__subtitle">{siteConfig.tagline}</p>
         <p className={styles.heroTagline}>
@@ -87,7 +87,7 @@ export default function Home() {
   return (
     <Layout
       title={siteConfig.title}
-      description="Cocos2d-Mono is a free, open-source C# game engine built on MonoGame. One NuGet package targets Windows, Linux, macOS, Android, and iOS."
+      description="Cocos2D-Mono is a free, open-source C# game engine built on MonoGame. One NuGet package targets Windows, Linux, macOS, Android, and iOS."
     >
       <HomepageHeader />
       <main>

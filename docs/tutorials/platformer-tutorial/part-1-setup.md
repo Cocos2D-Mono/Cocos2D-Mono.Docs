@@ -4,12 +4,12 @@ sidebar_position: 2
 
 # Part 1: Project Setup and Assets
 
-In this first part of the platformer tutorial, we'll set up our cocos2d-mono project and prepare the assets we'll need for our game.
+In this first part of the platformer tutorial, we'll set up our Cocos2D-Mono project and prepare the assets we'll need for our game.
 
 ## What We'll Accomplish
 
 By the end of this part, you'll have:
-- A working cocos2d-mono DesktopGL project
+- A working Cocos2D-Mono DesktopGL project
 - Game assets properly configured
 - A basic scene displaying a background
 - Understanding of the project structure
@@ -20,12 +20,12 @@ Before you begin, make sure you have:
 - Visual Studio 2019 or newer installed
 - .NET Core SDK installed
 - Basic C# knowledge
-- cocos2d-mono installed (see [Environment Setup](../../guides/getting-started/environment-setup.md))
+- Cocos2D-Mono installed (see [Environment Setup](../../guides/getting-started/environment-setup.md))
 
 ## Step 1: Create a New DesktopGL Project
 
 1. Open Visual Studio and select "Create a new project"
-2. Search for "cocos2d-mono" and select the "Cocos2D-Mono for DesktopGL (OpenGL Desktop Platforms)" template
+2. Search for "Cocos2D-Mono" and select the "Cocos2D-Mono for DesktopGL (OpenGL Desktop Platforms)" template
 3. Name your project "Platformer" and click "Create"
 
 If you don't have the template installed, you can:
@@ -40,7 +40,7 @@ Once created, your project will have the following structure:
 ```
 Platformer/
 ├── Content/           - Game assets like images and sounds
-├── AppDelegate.cs     - cocos2d-mono initialization and configuration
+├── AppDelegate.cs     - Cocos2D-Mono initialization and configuration
 ├── Game1.cs           - Main entry point and game loop
 ├── IntroLayer.cs      - Default template layer (you'll delete this)
 ├── Program.cs         - Program initialization
@@ -87,7 +87,7 @@ dotnet tool install --global dotnet-mgcb-editor
 
 ### Adding Content to Your Project
 
-The cocos2d-mono template already includes a Content.mgcb file in the Content folder, so you can proceed with adding your assets:
+The Cocos2D-Mono template already includes a Content.mgcb file in the Content folder, so you can proceed with adding your assets:
 
 1. Double-click the Content.mgcb file in the Content folder to open the MonoGame Content Pipeline Tool
 2. Add your assets using "Add" > "Existing Item" and select appropriate processors for each
@@ -246,7 +246,7 @@ Platformer/
 - No errors in the console
 
 ### Key Concepts Learned:
-- How to set up a cocos2d-mono project
+- How to set up a Cocos2D-Mono project
 - Understanding the content pipeline
 - Creating basic sprites and labels
 - Setting up a game layer

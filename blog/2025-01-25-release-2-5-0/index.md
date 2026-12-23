@@ -63,11 +63,11 @@ The following is a breakdown of these changes and the impact that comes with it.
 
 ### .NET 8 is here!
 
-A little late but it's finally here. Cocos2d-Mono is officially on .NET 8 and with that comes some big changes...some good and some bad but all to drive the library forward.
+A little late but it's finally here. Cocos2D-Mono is officially on .NET 8 and with that comes some big changes...some good and some bad but all to drive the library forward.
 
 ### Upgraded to Latest MonoGame
 
-Cocos2d-Mono is now officially running on the latest MonoGame, 3.8.2. 
+Cocos2D-Mono is now officially running on the latest MonoGame, 3.8.2. 
 
 ### Introducing SkiaSharp
 
@@ -83,7 +83,7 @@ While work went on to improve support for Linux & macOS using DesktopGL by intro
 
 So in an effort to better support specific platforms, like Linux and macOS, and make maintaining those platform specific concerns easier, there are now new platforms just for Linux and macOS!
 
-Introducing Cocos2d-Mono.Linux and Cocos2d-Mono.macOS. This is a very exciting update as this will allow these specific platforms to take better advantage of the platforms they run rather than holding certain implementations back because perhaps one platform doesn't support a specific library.
+Introducing Cocos2D-Mono.Linux and Cocos2D-Mono.macOS. This is a very exciting update as this will allow these specific platforms to take better advantage of the platforms they run rather than holding certain implementations back because perhaps one platform doesn't support a specific library.
 
 These are also great options for those that, for example, may not be interested in building games for Windows or just want to focus on developing on a certain platform and not bring in any other bloat from other platforms.
 
@@ -91,7 +91,7 @@ These are also great options for those that, for example, may not be interested 
 
 With the new platforms, specifically macOS, it is now easier to bring support for Metal! That's right! Metal support is coming for both iOS and macOS. 
 
-Rather than having a difficult time with intertwining OpenGL implementations with Metal in order to make both macOS and DesktopGL happy, the effort will be more streamlined now bringing Metal for macOS as part of Cocos2d-Mono.macOS, and to Cocos2d-Mono.iOS, and keep the OpenGL implementation separate in DesktopGL.
+Rather than having a difficult time with intertwining OpenGL implementations with Metal in order to make both macOS and DesktopGL happy, the effort will be more streamlined now bringing Metal for macOS as part of Cocos2D-Mono.macOS, and to Cocos2D-Mono.iOS, and keep the OpenGL implementation separate in DesktopGL.
 
 This also will help pave the way to introduce other libraries like Vulkan on the Linux platform. More on that later this year.
 
@@ -106,9 +106,9 @@ For now DesktopGL is not going anywhere. It is very important to me that Desktop
 
 It's important that I mention, with the introduction of macOS and Linux specific platforms, DesktopGL may fall a little behind in terms of advanced features, like supporting Metal for example. 
 
-And with that in mind, DesktopGL is going to be positioned more as the introductory platform, making it easy to get things up and running, as fast as possible. Take an idea and make it a proof of concept on multiple platforms with little to no friction. And if it makes sense for your project, there are the platform specific flavors of Cocos2d-Mono to suit those needs, Windows, Linux and macOS.
+And with that in mind, DesktopGL is going to be positioned more as the introductory platform, making it easy to get things up and running, as fast as possible. Take an idea and make it a proof of concept on multiple platforms with little to no friction. And if it makes sense for your project, there are the platform specific flavors of Cocos2D-Mono to suit those needs, Windows, Linux and macOS.
 
-I know there is a lot to digest here but my hope is that everyone is as excited as I am for the future of Cocos2d-Mono. This is also a small sneak peak into what is coming down the line for the library, there is much more coming later this year and I hope to have a more official roadmap soon.
+I know there is a lot to digest here but my hope is that everyone is as excited as I am for the future of Cocos2D-Mono. This is also a small sneak peak into what is coming down the line for the library, there is much more coming later this year and I hope to have a more official roadmap soon.
 
 
 Check it out & stay tuned for more to come!

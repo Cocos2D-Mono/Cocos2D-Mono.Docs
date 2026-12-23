@@ -45,7 +45,7 @@ Where practical, keep mechanical changes (renames, file moves) in a separate PR 
 behavior changes, so reviewers can read each one for what it is.
 
 After you submit a PR, your changes will be reviewed and provided with any constructive
-feedback to improve your submission. Once your changes are good for cocos2d-mono, your PR
+feedback to improve your submission. Once your changes are good for Cocos2D-Mono, your PR
 will be merged.
 
 ## Where changes live

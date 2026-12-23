@@ -4,14 +4,14 @@ sidebar_position: 1
 
 # Building a 2D Platformer - Overview
 
-This tutorial series will guide you through creating a simple 2D platformer game using cocos2d-mono with DesktopGL. We'll break this down into manageable parts, each with clear checkpoints so you can track your progress.
+This tutorial series will guide you through creating a simple 2D platformer game using Cocos2D-Mono with DesktopGL. We'll break this down into manageable parts, each with clear checkpoints so you can track your progress.
 
 ## Tutorial Structure
 
 This tutorial is divided into several parts, each building upon the previous one:
 
 ### [Part 1: Project Setup and Assets](./part-1-setup)
-- Setting up a cocos2d-mono DesktopGL project
+- Setting up a Cocos2D-Mono DesktopGL project
 - Creating and organizing game assets
 - Setting up the content pipeline
 - **Checkpoint**: A working project that displays a background
@@ -49,7 +49,7 @@ This tutorial is divided into several parts, each building upon the previous one
 ## What You'll Learn
 
 Throughout this tutorial series, you'll master:
-- Setting up a cocos2d-mono DesktopGL project
+- Setting up a Cocos2D-Mono DesktopGL project
 - Implementing Box2D physics for realistic movement
 - Creating a player character with controls
 - Building platforms and obstacles
@@ -65,7 +65,7 @@ Before you begin, make sure you have:
 - Visual Studio 2019 or newer installed
 - .NET Core SDK installed
 - Basic C# knowledge
-- cocos2d-mono installed (see [Environment Setup](../../guides/getting-started/environment-setup.md))
+- Cocos2D-Mono installed (see [Environment Setup](../../guides/getting-started/environment-setup.md))
 
 ## Final Result
 

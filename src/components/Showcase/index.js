@@ -51,7 +51,7 @@ export default function Showcase() {
     <section className={styles.showcase}>
       <div className="container">
         <div className={styles.header}>
-          <h2>Made with Cocos2d-Mono</h2>
+          <h2>Made with Cocos2D-Mono</h2>
           <p>Shipped games and apps built on the engine.</p>
         </div>
         <div className={styles.grid}>
@@ -60,7 +60,7 @@ export default function Showcase() {
           ))}
         </div>
         <p className={styles.cta}>
-          Built something with Cocos2d-Mono?{" "}
+          Built something with Cocos2D-Mono?{" "}
           <Link to="https://github.com/Cocos2D-Mono/cocos2d-mono/discussions/landing">
             Share it with us →
           </Link>

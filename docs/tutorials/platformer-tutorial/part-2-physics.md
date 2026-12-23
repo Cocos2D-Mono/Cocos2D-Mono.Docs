@@ -22,7 +22,7 @@ By the end of this part, you'll have:
 
 ## Step 1: Understanding Box2D Integration
 
-cocos2d-mono comes with Box2D physics built-in. Box2D uses a different coordinate system and units than cocos2d:
+Cocos2D-Mono comes with Box2D physics built-in. Box2D uses a different coordinate system and units than cocos2d:
 
 - **Box2D units**: Meters (optimal for objects 0.1 to 10 meters)
 - **cocos2d units**: Pixels

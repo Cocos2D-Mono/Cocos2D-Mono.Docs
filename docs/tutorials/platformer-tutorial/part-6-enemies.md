@@ -618,4 +618,4 @@ Ideas for your next parts:
 - Achievements and high scores
 - Mobile touch controls
 
-Thank you for following this tutorial series! You now have the foundation — and the patterns — to build complete 2D games with cocos2d-mono.
+Thank you for following this tutorial series! You now have the foundation — and the patterns — to build complete 2D games with Cocos2D-Mono.

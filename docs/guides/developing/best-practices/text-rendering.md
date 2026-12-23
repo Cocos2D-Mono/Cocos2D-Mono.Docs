@@ -5,7 +5,7 @@ title: Text Rendering
 
 # Text Rendering: Pick the Right Label
 
-Cocos2d-Mono has three ways to put text on screen. Two of them draw glyphs you shipped as
+Cocos2D-Mono has three ways to put text on screen. Two of them draw glyphs you shipped as
 content; the third rasterizes glyphs at runtime from the operating system's fonts. Picking
 the runtime one without meaning to is the single biggest "works today, bites you at porting
 time" decision in the engine — because the difference only becomes visible when you target

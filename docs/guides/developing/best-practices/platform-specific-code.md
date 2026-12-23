@@ -5,7 +5,7 @@ title: Platform-Specific Code
 
 # Platform-Specific Code: Seams First, Honest Guards Second
 
-Cocos2d-Mono multi-targets DesktopGL (Windows/Linux/macOS), WindowsDX, Android, and iOS from one codebase, and the engine's platform story keeps growing. Two rules keep platform-specific code from rotting.
+Cocos2D-Mono multi-targets DesktopGL (Windows/Linux/macOS), WindowsDX, Android, and iOS from one codebase, and the engine's platform story keeps growing. Two rules keep platform-specific code from rotting.
 
 ## Rule 1: Prefer a runtime seam over `#if`
 

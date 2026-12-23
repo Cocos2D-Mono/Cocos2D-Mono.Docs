@@ -6,6 +6,6 @@ sidebar_position: 2
 
 If you need help, please ask questions on our [community discussions](https://github.com/Cocos2D-Mono/cocos2d-mono/discussions).
 
-Thanks for reading this guide and helping make Cocos2d-Mono great!
+Thanks for reading this guide and helping make Cocos2D-Mono great!
 
-:heart: The Cocos2d-Mono Team
+:heart: The Cocos2D-Mono Team

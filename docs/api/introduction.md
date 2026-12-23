@@ -4,7 +4,7 @@ sidebar_position: 1
 
 # Introduction
 
-Welcome to the Cocos2d-Mono API documentation. This comprehensive reference guide provides detailed information about all the classes, methods, properties, and interfaces available in the Cocos2d-Mono framework.
+Welcome to the Cocos2D-Mono API documentation. This comprehensive reference guide provides detailed information about all the classes, methods, properties, and interfaces available in the Cocos2D-Mono framework.
 
 ## What You'll Find Here
 
@@ -20,5 +20,5 @@ The documentation is organized to help you quickly find and understand the funct
 - Search for specific classes, methods, or properties using the search functionality
 - Follow the cross-reference links to explore related functionality
 
-Whether you're new to Cocos2d-Mono or an experienced developer, this API reference will help you make the most of the framework's capabilities in your game development projects.
+Whether you're new to Cocos2D-Mono or an experienced developer, this API reference will help you make the most of the framework's capabilities in your game development projects.
 

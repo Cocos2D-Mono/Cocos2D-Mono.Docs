@@ -36,7 +36,7 @@ This release sees some great improvements to the library!
 
 Please note that this will be the final update under .NET 6. Updates going forward will be under .NET 7 as .NET 6 is end of life and this will allow better support with those working with .NET 8. .NET 7 allows the library to be on the latest version possible while still being able to support MonoGame.
 
-You can expect the move to .NET 7 will occur as part of the first release for 2024. Following that update, there will also be a roadmap released to show the direction of the library and some of the amazing features that are coming up. 2024 should be a big year for cocos2d-mono and I can't wait to show off why at the start of the year!
+You can expect the move to .NET 7 will occur as part of the first release for 2024. Following that update, there will also be a roadmap released to show the direction of the library and some of the amazing features that are coming up. 2024 should be a big year for Cocos2D-Mono and I can't wait to show off why at the start of the year!
 
 That said, once MonoGame makes the move to .NET 8, plans to move to .NET 8 will also be made.
 

@@ -6,7 +6,7 @@ const darkCodeTheme = require("prism-react-renderer").themes.dracula;
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
-  title: "Cocos2d-Mono",
+  title: "Cocos2D-Mono",
   tagline: "GO COCOS NUTS!",
   url: "https://cocos2d-mono.dev",
   baseUrl: "/",
@@ -74,9 +74,9 @@ const config = {
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
       navbar: {
-        title: "Cocos2d-Mono",
+        title: "Cocos2D-Mono",
         logo: {
-          alt: "Cocos2d-Mono Logo",
+          alt: "Cocos2D-Mono Logo",
           src: "img/logo.svg",
         },
         items: [
@@ -153,7 +153,7 @@ const config = {
             ],
           },
         ],
-        copyright: `Copyright © ${new Date().getFullYear()} Cocos2d-Mono. Built with Docusaurus.`,
+        copyright: `Copyright © ${new Date().getFullYear()} Cocos2D-Mono. Built with Docusaurus.`,
       },
       prism: {
         theme: lightCodeTheme,

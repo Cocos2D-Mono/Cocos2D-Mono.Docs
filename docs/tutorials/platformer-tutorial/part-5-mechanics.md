@@ -19,7 +19,7 @@ By the end of this part, you'll have:
 ## Prerequisites
 
 - Completed [Part 4: Platforms and Collision](./part-4-platforms)
-- Understanding of UI elements in cocos2d-mono
+- Understanding of UI elements in Cocos2D-Mono
 - Basic game state management concepts
 
 ## Step 1: Collectible Assets
@@ -174,7 +174,7 @@ You can find the complete code for this part in the [tutorial samples repository
 
 ## Congratulations! 🎉
 
-You've successfully created a complete 2D platformer game using cocos2d-mono! Your game features:
+You've successfully created a complete 2D platformer game using Cocos2D-Mono! Your game features:
 
 - **Physics-based gameplay** with Box2D integration
 - **Smooth character controls** with jump mechanics
